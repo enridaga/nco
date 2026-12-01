@@ -1,2 +1,5 @@
 __pycache__/
 robot.jar
+.DS_Store
+.java-version
+v2.2/.DS_Store
