@@ -7,6 +7,12 @@ Documentation: https://enridaga.github.io/nco/
 | 2.2 (latest) | [`v2.2/`](v2.2/) | [v2.2/](https://enridaga.github.io/nco/v2.2/) |
 | 1.4.3 | [`archive/1.4/`](archive/1.4/) | [archive/1.4/docs/](https://enridaga.github.io/nco/archive/1.4/docs/) |
 
+### Extensions (v2.2)
+
+| Extension | Files |
+| --------- | ----- |
+| Schema.org Organisation taxonomy (maps `nco:Organization` to `schema:Organization`)          | [`owl`](v2.2/extensions/nco-schemaorg.owl) · [`ttl`](v2.2/extensions/nco-schemaorg.ttl)      |
+
 Each version folder holds the ontology as Turtle, RDF/XML, N-Triples, JSON-LD and Manchester syntax (`ontology.*`).
 
 ## Building the documentation
