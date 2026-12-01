@@ -1,9 +1,10 @@
-Prefix: dcterms: <http://purl.org/dc/terms/>
 Prefix: nco: <http://data.open.ac.uk/ontology/newsclassification/v2#>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
 Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix: skos: <http://www.w3.org/2004/02/skos/core#>
+Prefix: swrla: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#>
+Prefix: terms: <http://purl.org/dc/terms/>
 Prefix: time: <http://www.w3.org/2006/time#>
 Prefix: xml: <http://www.w3.org/XML/1998/namespace>
 Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
@@ -12,49 +13,19 @@ Prefix: : <http://data.open.ac.uk/ontology/newsclassification/v2>
 
 
 Ontology: <http://data.open.ac.uk/ontology/newsclassification/v2>
-<http://github.com/EnricoMotta/ontologies/newsclassification/v2.2.0>
+<http://data.open.ac.uk/ontology/newsclassification/v2.2.0>
 Import: <http://www.w3.org/2000/01/rdf-schema#>
 Import: <http://www.w3.org/2004/02/skos/core>
 Import: <http://www.w3.org/2006/time#2016>
 
 Annotations: 
-    dcterms:title "News Classification Ontology (NCO)"@en,
+    terms:title "News Classification Ontology (NCO)"@en,
     rdfs:comment "The News Classification Ontology (NCO) v2.2. It defines the concepts needed to discuss news coverage.  These concepts include Entities, Events, Situations, Categorical Topics, Claims and Viewpoints. This ontology extends nco v1.4.3 by adding characterizations of agents (persons and organizations) and further developing the modelling of claims and utterances
 
 Preferred prefix is `nco: <https://data.open.ac.uk/ontology/newsclassification/v2#>`."@en,
     rdfs:comment "We import SKOS, TimeOntology"@en,
     rdfs:label "News Classification Ontology (NCO)"@en
 
-AnnotationProperty: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled>
-
-    
-AnnotationProperty: dcterms:contributor
-
-    
-AnnotationProperty: dcterms:created
-
-    
-AnnotationProperty: dcterms:creator
-
-    
-AnnotationProperty: dcterms:description
-
-    
-AnnotationProperty: dcterms:isVersionOf
-
-    
-AnnotationProperty: dcterms:license
-
-    
-AnnotationProperty: dcterms:modified
-
-    
-AnnotationProperty: dcterms:rights
-
-    
-AnnotationProperty: dcterms:title
-
-    
 AnnotationProperty: rdfs:comment
 
     
@@ -62,6 +33,36 @@ AnnotationProperty: rdfs:label
 
     
 AnnotationProperty: rdfs:seeAlso
+
+    
+AnnotationProperty: swrla:isRuleEnabled
+
+    
+AnnotationProperty: terms:contributor
+
+    
+AnnotationProperty: terms:created
+
+    
+AnnotationProperty: terms:creator
+
+    
+AnnotationProperty: terms:description
+
+    
+AnnotationProperty: terms:isVersionOf
+
+    
+AnnotationProperty: terms:license
+
+    
+AnnotationProperty: terms:modified
+
+    
+AnnotationProperty: terms:rights
+
+    
+AnnotationProperty: terms:title
 
     
 AnnotationProperty: xsd:pattern
@@ -1022,16 +1023,16 @@ This is expressed by  means of a property chain specialising property :hasTime"@
 Class: nco:Organization
 
     SubClassOf: 
-        nco:PersonOrOganization
+        nco:PersonOrOrganization
     
     
 Class: nco:Person
 
     SubClassOf: 
-        nco:PersonOrOganization
+        nco:PersonOrOrganization
     
     
-Class: nco:PersonOrOganization
+Class: nco:PersonOrOrganization
 
     EquivalentTo: 
         nco:Organization or nco:Person
@@ -1065,7 +1066,7 @@ This constraint is expressed through a property chain specialising time:interval
 Class: nco:Publisher
 
     SubClassOf: 
-        nco:PersonOrOganization,
+        nco:PersonOrOrganization,
         nco:Organization or nco:Person
     
     
